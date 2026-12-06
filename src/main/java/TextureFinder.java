@@ -25,30 +25,32 @@ public class TextureFinder extends Thread {
     //search parameters are in the Main class
 
     static {
-        // data y62 大概率為1.21.1
-        formation.add(new RotationInfo(0, 0, 1, 3, false));
-        formation.add(new RotationInfo(0, 0, 2, 3, false));
-        formation.add(new RotationInfo(0, 0, 3, 0, false));
-        formation.add(new RotationInfo(1, 0, 1, 3, false));
-        formation.add(new RotationInfo(1, 0, 0, 3, false));
-        formation.add(new RotationInfo(3, 0, 0, 3, false));
-        formation.add(new RotationInfo(3, 0, 1, 0, false));
-        formation.add(new RotationInfo(4, 0, 0, 1, false));
-        formation.add(new RotationInfo(4, 0, 1, 3, false));
-        formation.add(new RotationInfo(0, 0, -1, 2, false));
-        formation.add(new RotationInfo(-1, 0, 0, 0, false));
-        formation.add(new RotationInfo(-1, 0, 1, 3, false));
-        formation.add(new RotationInfo(-4, 0, 0, 1, false));
-        formation.add(new RotationInfo(-4, 0, -1, 0, false));
-        formation.add(new RotationInfo(-5, 0, 0, 3, false));
-        formation.add(new RotationInfo(-5, 0, -1, 0, false));
-        formation.add(new RotationInfo(-8, 0, 1, 3, false));
-        formation.add(new RotationInfo(-8, 0, 3, 3, false));
-        formation.add(new RotationInfo(-9, 0, 3, 0, false));
-        formation.add(new RotationInfo(-11, 0, 1, 1, false));
-        formation.add(new RotationInfo(-11, 0, 0, 3, false));
-        formation.add(new RotationInfo(-11, 0, -1, 0, false));
+        // data y60-75 約翰小新 大概率為1.21.1
+        formation.add(new RotationInfo(0, 0, 0, 0, false));
+        formation.add(new RotationInfo(0, 0, -1, 1, false));
+        formation.add(new RotationInfo(-1, 0, 0, 2, false));
+        formation.add(new RotationInfo(-1, 0, -1, 1, false));
+        formation.add(new RotationInfo(-2, 0, 0, 3, false));
+        formation.add(new RotationInfo(-2, 0, -1, 2, false));
+        formation.add(new RotationInfo(-2, 0, -2, 2, false));
+        formation.add(new RotationInfo(-2, 0, -3, 2, false));
+        formation.add(new RotationInfo(-2, 0, -4, 3, false));
+        formation.add(new RotationInfo(-1, 0, -3, 3, false));
+        formation.add(new RotationInfo(-3, 0, -2, 2, false));
+        formation.add(new RotationInfo(-3, 0, -3, 1, false));
+        formation.add(new RotationInfo(-3, 0, -4, 0, false));
+        formation.add(new RotationInfo(-4, 0, -4, 2, false));
+        formation.add(new RotationInfo(-4, 0, -3, 2, false));
+        formation.add(new RotationInfo(-11, 0, 0, 1, false));
+        formation.add(new RotationInfo(-11, 0, 1, 0, false));
+        formation.add(new RotationInfo(-12, 1, 1, 3, false));
+        formation.add(new RotationInfo(-11, 1, 5, 0, false));
+        formation.add(new RotationInfo(-11, 2, 7, 0, false));
+        formation.add(new RotationInfo(-12, 0, 0, 3, false));
+        formation.add(new RotationInfo(-13, 0, 0, 2, false));
+        formation.add(new RotationInfo(-13, 0, -1, 0, false));
         formation.add(new RotationInfo(-12, 0, -1, 2, false));
+        formation.add(new RotationInfo(-14, 0, -1, 1, false));
         //
         //for 1.21.8 testing y63
         //

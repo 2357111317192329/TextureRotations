@@ -15,7 +15,7 @@ public class Main {
 
     public static final int xMin = -29999984, xMax = 29999984;
     public static final int zMin = -29999984, zMax = 29999984;
-    public static final int yMin = 62    , yMax = 62;//yMin = 62    , yMax = 62;
+    public static final int yMin = 60    , yMax = 75;//yMin = 62    , yMax = 62;
     public static final int threads = 4;
     public static final int BATCH_SIZE=10000000;
     public static boolean STOP = false;
@@ -73,7 +73,7 @@ public class Main {
         for (cl_device_id dev : gpuDevices) {
             runners.add(new GpuRunner(dev));
         }
-        int startd=23018178;//10641139
+        int startd=0;//10641139
         AtomicInteger nextD = new AtomicInteger(startd);
         ProgressTracker progress = new ProgressTracker(startd);
         List<TextureFinder> workers = new ArrayList<>();
